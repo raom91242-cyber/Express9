@@ -8,9 +8,9 @@
 </head>
 
 <body>
-    <form action="">
+    <form onsubmit="onSubmitHandler(event)">
         <label for="product">Product Name
-            <input type="text" name="product" id="product">
+            <input type="text" name="productName" id="product">
         </label>
         <label for="submit">
             <button type="submit" name="submit" id="submit">
@@ -19,5 +19,9 @@
         </label>
     </form>
 </body>
+
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script src="/js/product.js"></script>
+
 
 </html>
